@@ -4,7 +4,7 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.policyguard.policyguard_ai.model.ComplianceRule;
 import com.policyguard.policyguard_ai.repository.ComplianceRuleRepository;
-import org.springframework.ai.chat.client.ChatClient;
+// import org.springframework.ai.chat.client.ChatClient; // Temporarily commented for Java upgrade
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -12,14 +12,14 @@ import java.util.List;
 @Service
 public class RuleExtractionService {
 
-    private final ChatClient chatClient;
+    // private final ChatClient chatClient; // Temporarily commented for Java upgrade
     private final ComplianceRuleRepository repository;
     private final ObjectMapper objectMapper;
 
     // The ChatClient.Builder is automatically provided by the
     // spring-ai-starter-model-google-genai dependency.
-    public RuleExtractionService(ChatClient.Builder builder, ComplianceRuleRepository repository) {
-        this.chatClient = builder.build();
+    public RuleExtractionService(/* ChatClient.Builder builder, */ ComplianceRuleRepository repository) {
+        // this.chatClient = builder.build(); // Temporarily commented for Java upgrade
         this.repository = repository;
         this.objectMapper = new ObjectMapper();
     }

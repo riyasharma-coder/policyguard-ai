@@ -26,11 +26,7 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
-		<dependency>
-			<groupId>org.springframework.ai</groupId>
-			<artifactId>spring-ai-google-genai-starter</artifactId>
-			<version>${spring-ai.version}</version>
-		</dependency>
+		<!-- Spring AI - to be restored after Java upgrade with compatible version -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-data-jpa</artifactId>

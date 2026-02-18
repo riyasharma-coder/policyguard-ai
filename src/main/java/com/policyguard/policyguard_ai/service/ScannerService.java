@@ -6,7 +6,7 @@ import com.policyguard.policyguard_ai.model.Violation;
 import com.policyguard.policyguard_ai.repository.CompanyRecordRepository;
 import com.policyguard.policyguard_ai.repository.ComplianceRuleRepository;
 import com.policyguard.policyguard_ai.repository.ViolationRepository;
-import org.springframework.ai.chat.client.ChatClient;
+// import org.springframework.ai.chat.client.ChatClient; // Temporarily commented for Java upgrade
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
@@ -18,16 +18,16 @@ import java.util.List;
 public class ScannerService {
 
     private static final Logger logger = LoggerFactory.getLogger(ScannerService.class);
-    private final ChatClient chatClient;
+    // private final ChatClient chatClient; // Temporarily commented for Java upgrade
     private final ComplianceRuleRepository ruleRepo;
     private final CompanyRecordRepository recordRepo;
     private final ViolationRepository violationRepo;
 
-    public ScannerService(ChatClient.Builder builder,
+    public ScannerService(/* ChatClient.Builder builder, */ // Temporarily commented for Java upgrade
                           ComplianceRuleRepository ruleRepo,
                           CompanyRecordRepository recordRepo,
                           ViolationRepository violationRepo) {
-        this.chatClient = builder.build();
+        // this.chatClient = builder.build(); // Temporarily commented for Java upgrade
         this.ruleRepo = ruleRepo;
         this.recordRepo = recordRepo;
         this.violationRepo = violationRepo;
